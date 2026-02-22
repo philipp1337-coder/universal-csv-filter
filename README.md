@@ -23,7 +23,7 @@ broken lines arent fixed yet
 
 ##  Installation & Usage
 1. Clone this repository:
-   git clone [https://github.com/philipp1337-coder/universal-csv-filter.git]
+   git clone https://github.com/philipp1337-coder/universal-csv-filter.git
 
 if you dont allready have them bash instal pip install pandas 
 
