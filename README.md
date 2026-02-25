@@ -1,11 +1,11 @@
 # Universal CSV/TSV Chunk Filter
-A lightweight Python tool to filter massive datasets without crashing your RAM.
+A CSV and TSV Filter/Scaller with a easy to understand interface 
 
 ##  Why this tool?
-Working with large datasets (like i personaly did with OpenFoodFacts) can be difficult because they often don't fit into the memory (RAM). This tool uses **Pandas Chunking** to process files line by line and saves only the data you actually need.
+Working with large datasets (like i personaly did with OpenFoodFacts) can be difficult because they often don't fit into the memory (RAM). This tool uses Pandas Chunking to process files line by line and saves only the data you actually need.
 
 ## Features
-- **Memory Efficient:** Processes files in chunks of 100,000 rows.(easily changabel to a higher amount under chunk size var)
+- **Memory Efficient:** Processes files in chunks of 100,000 rows.(easily changabel to a higher amount in the interface)
 - **Universal:** Works with any CSV or TSV file.
 - **Auto-Compression:** Saves output as `.gz` to save disk space.
 - **Easy to use:** by running the python skript you get an easy understanding of what to do 
@@ -17,7 +17,7 @@ whilest the new file is just an overwrite of your existing one which will save y
 
 ## What to watch out for
 TSV is more or less just experimental
-broken lines arent fixed yet 
+broken lines arent fixed yet
 
 
 
